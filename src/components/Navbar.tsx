@@ -43,7 +43,7 @@ const Navbar = () => {
     <>
       <div className="header">
         <a href="/#" className="navbar-title" data-cursor="disable">
-          Logo
+          Lennon
         </a>
         <a
           href="mailto:lennonsalen098@gmail.com"
@@ -60,7 +60,7 @@ const Navbar = () => {
           </li>
           <li>
             <a data-href="#work" href="#work">
-              <HoverLinks text="WORK" />
+              <HoverLinks text="SHOWREEL" />
             </a>
           </li>
           <li>
